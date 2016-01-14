@@ -4,7 +4,7 @@ This page is designed to explain how to import SUBLIBinal_AVR into the Arduino I
 
 ##### Steps:
 - Install [Arduino IDE](https://www.arduino.cc/en/Main/Software)
-- [[Get the[Source Code|Using-SUBLIBinal#get-the-source-code]]
+- [[Get theSource Code|Using-SUBLIBinal#get-the-source-code]]
 - [[Run the packaging script|Using-SUBLIBinal#run-the-packaging-script]]
 
 ---
