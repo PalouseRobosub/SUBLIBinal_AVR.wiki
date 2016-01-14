@@ -2,7 +2,6 @@
 This page contains information about global SUBLIBinal enumerations. These enumerations are used throughout the other peripheral libraries. Please refer to the following list to read more about different enumerations.
 ### Enumerations:
 * [[Error|SUBLIBinal-Enumerations#error]]
-* [[Pin|SUBLIBinal-Enumerations#pin]]
 * [[boolean|SUBLIBinal-Enumerations#boolean]]
 
 ---  
