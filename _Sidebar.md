@@ -23,7 +23,6 @@
 * [[Enumerations|Analog-Comparator-Enumerations]]
 * [[Structures|Analog-Comparator-Structures]]
 * [[Functions|Analog-Comparator-Functions]]
-* [[Pins|Analog-Comparator-Pins]]
 
 ---
 
@@ -31,7 +30,6 @@
 * [[Enumerations|Ext-Int-Enumerations]]
 * [[Structures|Ext-Int-Structures]]
 * [[Functions|Ext-Int-Functions]]
-* [[Pins|External-Interrupt-Pins]]
 
 ---
 
@@ -56,7 +54,6 @@
 * [[Enumerations|PWM-Enumerations]]
 * [[Structures|PWM-Structures]]
 * [[Functions|PWM-Functions]]
-* [[Pins|PWM-Pins]]
 
 ---
 
@@ -78,7 +75,6 @@
 * [[Enumerations|UART-Enumerations]]
 * [[Structures|UART-Structures]]
 * [[Functions|UART-Functions]]
-* [[Pins|UART-Pins]]
 
 ---
 ### [[Code Examples|Code-Examples]]
